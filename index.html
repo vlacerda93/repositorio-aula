@@ -3,11 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vinicius Lacerda | Portfólio</title>
+    <title>Vinicius Lacerda | Desenvolvedor de Software & Cibersegurança</title>
+    <meta name="description" content="Portfólio profissional de Vinicius Lacerda - Desenvolvedor de Software e Pesquisador de Segurança da Informação.">
     <!-- Fonte Moderna do Google -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
     <!-- Devicon & FontAwesome -->
     <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -18,60 +19,76 @@
     <!-- Navegação estilo Glassmorphism -->
     <header class="navbar">
         <div class="logo">VL<span>.</span></div>
+        <button class="mobile-menu-btn" aria-label="Alternar Menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
         <nav>
             <ul class="nav-links">
                 <li><a href="#hero">Início</a></li>
                 <li><a href="#biografia">Sobre Mim</a></li>
+                <li><a href="#educacao">Formação</a></li>
                 <li><a href="#projetos">Projetos</a></li>
                 <li><a href="#contato">Contato</a></li>
             </ul>
         </nav>
     </header>
 
-    <!-- Seção Principal (Hero) -->
     <main>
+        <!-- Seção Principal (Hero) -->
         <section id="hero" class="hero-section">
             <!-- Canvas do Matrix -->
             <canvas id="matrix-canvas"></canvas>
             <div class="hero-content">
                 <span class="greeting">Olá, meu nome é</span>
                 <h1>Vinicius Lacerda</h1>
-                <h2 class="subtitle">Desenvolvedor de Software & Pesquisador de Segurança</h2>
+                <h2 class="subtitle">
+                    <span id="typing-text"></span><span class="typed-cursor">|</span>
+                </h2>
                 <p>Construindo aplicações web modernas, seguras e de alta performance. Unindo a precisão da lógica de programação com o olhar analítico da segurança da informação.</p>
                 <div class="hero-buttons">
-                    <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
-                    <a href="#contato" class="btn btn-secondary">Entrar em Contato</a>
+                    <a href="#projetos" class="btn btn-primary"><i class="fa-solid fa-code"></i> Ver Projetos</a>
+                    <a href="#contato" class="btn btn-secondary"><i class="fa-solid fa-paper-plane"></i> Entrar em Contato</a>
                 </div>
             </div>
-            <!-- Elemento decorativo visual -->
-            <div class="hero-glow"></div>
         </section>
 
         <!-- Seção de Biografia -->
-        <section id="biografia" class="bio-section">
+        <section id="biografia" class="bio-section reveal">
+            <!-- Bandeira de Pernambuco (Arco-íris & Estrela Decorativos) -->
+            <div class="pe-flag-bg" aria-hidden="true">
+                <svg viewBox="0 0 600 300" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                    <polygon points="300,25 306,43 325,43 310,54 315,72 300,61 285,72 290,54 275,43 294,43" fill="#ffcb05" opacity="0.85"/>
+                    <path d="M 40,300 A 260,260 0 0,1 560,300" fill="none" stroke="#e32636" stroke-width="24" stroke-linecap="round" />
+                    <path d="M 68,300 A 232,232 0 0,1 532,300" fill="none" stroke="#ffcb05" stroke-width="24" stroke-linecap="round" />
+                    <path d="M 96,300 A 204,204 0 0,1 504,300" fill="none" stroke="#00b894" stroke-width="24" stroke-linecap="round" />
+                </svg>
+            </div>
             <div class="container">
                 <h2 class="section-title">Sobre <span>Mim</span></h2>
                 <div class="bio-content">
                     <div class="bio-card">
-                        <p>Sou graduando em Análise e Desenvolvimento de Sistemas e um desenvolvedor movido pelo desafio de traduzir lógica complexa em código limpo, eficiente e seguro. Minha trajetória combina uma sólida bagagem técnica em infraestrutura de redes com a paixão pelo desenvolvimento de software moderno e pela Cibersegurança.</p>
+                        <p>Sou graduando em <strong>Análise e Desenvolvimento de Sistemas</strong> e um desenvolvedor movido pelo desafio de traduzir lógica complexa em código limpo, eficiente e seguro.</p>
+                        <p>Minha trajetória combina uma sólida bagagem técnica em infraestrutura de redes com a paixão pelo desenvolvimento de software moderno me aprimorando em <strong>DevOps</strong> e <strong>Cibersegurança</strong>.</p>
                         <p>Atualmente, divido o meu foco entre a criação de interfaces web responsivas e o desenvolvimento de ferramentas de backend automatizadas — como analisadores de logs em Python e aplicações estruturadas em microsserviços com Docker.</p>
-                        <p>Minha filosofia de trabalho é moldada pela disciplina e constância do Karate: acredito que a busca pela excelência técnica, a atenção aos detalhes e a resiliência são fundamentais para solucionar problemas complexos. Estou pronto para conectar essa mentalidade a ambientes de inovação e tecnologia de ponta, contribuindo ativamente para o ecossistema tecnológico.</p>
+                        <p>Minha filosofia de trabalho é moldada pela disciplina e constância do <em>Karate</em>: acredito que a busca pela excelência técnica, a atenção aos detalhes e a resiliência são fundamentais para solucionar problemas complexos. Estou pronto para conectar essa mentalidade a ambientes de inovação e tecnologia de ponta, contribuindo ativamente para o ecossistema tecnológico.</p>
                         <p>Acredito que a tecnologia existe para aproximar pessoas e impulsionar negócios. Ser desenvolvedor me permite conectar com diferentes mundos, conhecer novas histórias e gerar um impacto direto e positivo na vida de clientes e usuários através de soluções eficientes e seguras.</p>
                         
                         <div class="skills-wrapper">
                             <div class="skill-category">
-                                <h3><i class="fa-solid fa-code"></i> Front-End</h3>
+                                <h3><i class="fa-solid fa-code"></i> Front-End & Interfaces</h3>
                                 <div class="skills">
                                     <div class="skill-icon"><i class="devicon-html5-plain colored"></i><span>HTML5</span></div>
                                     <div class="skill-icon"><i class="devicon-css3-plain colored"></i><span>CSS3</span></div>
                                     <div class="skill-icon"><i class="devicon-javascript-plain colored"></i><span>JavaScript</span></div>
-                                    <div class="skill-icon"><i class="fa-solid fa-mobile-screen colored-icon"></i><span>UI/UX Resp.</span></div>
+                                    <div class="skill-icon"><i class="devicon-typescript-plain colored"></i><span>TypeScript</span></div>
+                                    <div class="skill-icon"><i class="devicon-react-original colored"></i><span>React</span></div>
                                 </div>
                             </div>
                             
                             <div class="skill-category">
-                                <h3><i class="fa-solid fa-shield-halved"></i> DevOps & Segurança</h3>
+                                <h3><i class="fa-solid fa-shield-halved"></i> DevOps, Segurança & Backend</h3>
                                 <div class="skills">
+                                    <div class="skill-icon"><i class="devicon-python-plain colored"></i><span>Python</span></div>
                                     <div class="skill-icon"><i class="fa-solid fa-magnifying-glass-chart colored-icon"></i><span>Blue Team</span></div>
                                     <div class="skill-icon"><i class="fa-solid fa-bug-slash colored-icon"></i><span>Mitigação</span></div>
                                     <div class="skill-icon"><i class="devicon-debian-plain colored"></i><span>Linux</span></div>
@@ -80,7 +97,7 @@
                             </div>
 
                             <div class="skill-category">
-                                <h3><i class="fa-solid fa-database"></i> Bancos de Dados & Ferramentas</h3>
+                                <h3><i class="fa-solid fa-database"></i> Banco de Dados & Ferramentas</h3>
                                 <div class="skills">
                                     <div class="skill-icon"><i class="devicon-postgresql-plain colored"></i><span>PostgreSQL</span></div>
                                     <div class="skill-icon"><i class="devicon-git-plain colored"></i><span>Git</span></div>
@@ -94,42 +111,96 @@
             </div>
         </section>
 
+        <!-- Nova Seção de Formação & Certificações -->
+        <section id="educacao" class="education-section reveal">
+            <div class="container">
+                <h2 class="section-title">Formação & <span>Especialização</span></h2>
+                <div class="edu-grid">
+                    <div class="edu-card">
+                        <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <h3>Análise e Desenvolvimento de Sistemas</h3>
+                        <span class="edu-subtitle">Graduação Tecnológica</span>
+                        <p>Foco em engenharia de software, modelagem de dados, arquitetura de sistemas web e boas práticas de desenvolvimento seguro.</p>
+                    </div>
+
+                    <div class="edu-card">
+                        <div class="edu-icon"><i class="fa-solid fa-network-wired"></i></div>
+                        <h3>Infraestrutura de Redes & Linux</h3>
+                        <span class="edu-subtitle">Base Técnica & Prática</span>
+                        <p>Conhecimento consolidado em protocolos de rede (TCP/IP), administração de sistemas Linux/Debian e containerização com Docker.</p>
+                    </div>
+
+                    <div class="edu-card">
+                        <div class="edu-icon"><i class="fa-solid fa-user-shield"></i></div>
+                        <h3>Cibersegurança & Blue Team</h3>
+                        <span class="edu-subtitle">Especialização Contínua</span>
+                        <p>Análise de logs, monitoramento de tráfego de rede, estudo de vulnerabilidades OWASP Top 10 e práticas de defesa cibernética.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- Seção de Projetos -->
-        <section id="projetos" class="projects-section">
+        <section id="projetos" class="projects-section reveal">
             <div class="container">
                 <h2 class="section-title">Meus <span>Projetos</span></h2>
+
+                <!-- Filtros de Projetos -->
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all"><i class="fa-solid fa-border-all"></i> Todos</button>
+                    <button class="filter-btn" data-filter="sec"><i class="fa-solid fa-shield-halved"></i> Segurança & Python</button>
+                    <button class="filter-btn" data-filter="web"><i class="fa-solid fa-laptop-code"></i> Desenvolvimento Web</button>
+                </div>
+
                 <div class="projects-grid">
-                    <!-- Fuinha -->
-                    <div class="project-card">
+                    <!-- Fuinha Network Monitor -->
+                    <div class="project-card" data-category="sec">
                         <div class="project-img">
-                            <img src="assets/fuinha_mockup.png" alt="Fuinha Analiser">
+                            <img src="assets/fuinha_mockup.png" alt="Fuinha Network Monitor">
                         </div>
                         <div class="project-info">
                             <h3>Fuinha Network Monitor</h3>
-                            <p>Um monitor de rede em tempo real feito em Python. Identifica processos gerando tráfego e fornece insights de segurança na interface.</p>
-                            <a href="https://github.com/vlacerda93/fuinha-network-monitor" target="_blank" class="btn btn-primary"><i class="fa-brands fa-github"></i> Ver no GitHub</a>
+                            <p>Um monitor de rede em tempo real desenvolvido em Python. Identifica processos atrelados ao tráfego de rede e fornece métricas essenciais para segurança.</p>
+                            <div class="project-tags">
+                                <span class="project-tag"><i class="devicon-python-plain colored"></i> Python</span>
+                                <span class="project-tag"><i class="fa-solid fa-network-wired"></i> Redes</span>
+                                <span class="project-tag"><i class="fa-solid fa-shield-halved"></i> Blue Team</span>
+                            </div>
+                            <a href="https://github.com/vlacerda93/fuinha-network-monitor" target="_blank" class="btn btn-primary"><i class="fa-brands fa-github"></i> Repositório GitHub</a>
                         </div>
                     </div>
-                    <!-- Mero -->
-                    <div class="project-card">
+
+                    <!-- Escuna Mero Turismo -->
+                    <div class="project-card" data-category="web">
                         <div class="project-img">
-                            <img src="assets/mero_mockup.png" alt="Escuna Mero">
+                            <img src="assets/mero_mockup.png" alt="Escuna Mero Turismo">
                         </div>
                         <div class="project-info">
                             <h3>Escuna Mero Turismo</h3>
-                            <p>Website moderno desenvolvido em Next.js e React para empresa de passeios tropicais. Design focado na experiência do usuário.</p>
-                            <a href="https://github.com/vlacerda93/mero-turismo-website" target="_blank" class="btn btn-primary"><i class="fa-brands fa-github"></i> Ver no GitHub</a>
+                            <p>Plataforma web comercial moderna desenvolvida para passeios marítimos, focada na experiência do usuário (UX/UI) e responsividade perfeita.</p>
+                            <div class="project-tags">
+                                <span class="project-tag"><i class="devicon-nextjs-original"></i> Next.js</span>
+                                <span class="project-tag"><i class="devicon-react-original colored"></i> React</span>
+                                <span class="project-tag"><i class="devicon-css3-plain colored"></i> CSS3</span>
+                            </div>
+                            <a href="https://github.com/vlacerda93/mero-turismo-website" target="_blank" class="btn btn-primary"><i class="fa-brands fa-github"></i> Repositório GitHub</a>
                         </div>
                     </div>
-                    <!-- PrintBord -->
-                    <div class="project-card">
+
+                    <!-- PrintBord Landing Page -->
+                    <div class="project-card" data-category="web">
                         <div class="project-img">
-                            <img src="assets/printbord_mockup.png" alt="PrintBord">
+                            <img src="assets/printbord_mockup.png" alt="PrintBord Landing Page">
                         </div>
                         <div class="project-info">
                             <h3>PrintBord Landing Page</h3>
-                            <p>Landing page construída com Vite, React e TypeScript para promover serviços de impressão e comunicação visual.</p>
-                            <a href="https://github.com/vlacerda93/printbord-landing-page" target="_blank" class="btn btn-primary"><i class="fa-brands fa-github"></i> Ver no GitHub</a>
+                            <p>Landing page responsiva de alta performance construída para empresa de comunicação visual e serviços de impressão gráfica.</p>
+                            <div class="project-tags">
+                                <span class="project-tag"><i class="devicon-vite-plain colored"></i> Vite</span>
+                                <span class="project-tag"><i class="devicon-typescript-plain colored"></i> TypeScript</span>
+                                <span class="project-tag"><i class="devicon-react-original colored"></i> React</span>
+                            </div>
+                            <a href="https://github.com/vlacerda93/printbord-landing-page" target="_blank" class="btn btn-primary"><i class="fa-brands fa-github"></i> Repositório GitHub</a>
                         </div>
                     </div>
                 </div>
@@ -137,25 +208,47 @@
         </section>
 
         <!-- Seção de Contato -->
-        <section id="contato" class="contact-section">
+        <section id="contato" class="contact-section reveal">
             <div class="container">
                 <h2 class="section-title">Entrar em <span>Contato</span></h2>
-                <div class="contact-content">
-                    <p>Tem um projeto em mente, precisa de soluções em software ou quer falar sobre cibersegurança? Me mande uma mensagem!</p>
-                    <div class="contact-links">
-                        <a href="https://github.com/vlacerda93" target="_blank" class="contact-btn"><i class="devicon-github-original"></i> GitHub</a>
-                        <a href="#" class="contact-btn"><i class="devicon-linkedin-plain"></i> LinkedIn</a>
-                        <a href="mailto:contato@exemplo.com" class="contact-btn"><i class="fa-solid fa-envelope"></i> E-mail</a>
+                <div class="contact-grid">
+                    <div class="contact-info-card">
+                        <h3>Vamos conversar!</h3>
+                        <p>Tem um projeto em mente, precisa de soluções em desenvolvimento de software ou quer discutir sobre cibersegurança? Sinta-se à vontade para me mandar uma mensagem.</p>
+                        <div class="contact-links">
+                            <a href="https://github.com/vlacerda93" target="_blank" class="contact-btn"><i class="devicon-github-original"></i> GitHub</a>
+                            <a href="https://www.linkedin.com/in/vinicius-lacerda-pe/" target="_blank" class="contact-btn"><i class="devicon-linkedin-plain colored"></i> LinkedIn</a>
+                            <a href="mailto:viniciuslacerda2@hotmail.com" class="contact-btn"><i class="fa-solid fa-envelope"></i> E-mail Direct</a>
+                        </div>
                     </div>
+
+                    <form id="contact-form" class="contact-form" action="https://formsubmit.co/ajax/viniciuslacerda2@hotmail.com" method="POST">
+                        <h3>Enviar Mensagem</h3>
+                        <div class="form-group">
+                            <label for="form-name">Seu Nome</label>
+                            <input type="text" id="form-name" placeholder="Digite seu nome" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-email">Seu E-mail</label>
+                            <input type="email" id="form-email" placeholder="nome@exemplo.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message">Sua Mensagem</label>
+                            <textarea id="form-message" rows="4" placeholder="Escreva sua mensagem aqui..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit"><i class="fa-solid fa-paper-plane"></i> Enviar Mensagem</button>
+                        <div id="form-status" class="form-status"></div>
+                    </form>
                 </div>
             </div>
         </section>
     </main>
 
     <footer>
-        <p>Em desenvolvimento...</p>
+        <p>&copy; 2026 Vinicius Lacerda. Todos os direitos reservados. Desenvolvido com foco em alta performance e segurança.</p>
     </footer>
 
     <script src="matrix.js"></script>
+    <script src="main.js"></script>
 </body>
 </html>
